@@ -1,0 +1,13 @@
+#include <stdio.h>
+int main(void)
+{
+    int Tc;
+    int Tf;
+
+    printf("Please enter the Tf: ");
+    scanf("%d", &Tf);
+    Tc=(Tf-32)*100/(212-32);
+    printf("The temp in Cellsuis is: %d\n", Tc);
+    printf("The temp in Fernhait is: %d\n", Tf);
+    return 0;
+}
