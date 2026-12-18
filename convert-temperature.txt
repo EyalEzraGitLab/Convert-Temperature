@@ -6,7 +6,7 @@ int main(void)
 
     printf("Please enter the Tf: ");
     scanf("%d", &Tf);
-    printf("The value saved\n");
+    printf("The value has been saved\n");
     Tc=(Tf-32)*100/(212-32);
     printf("The temp in Cellsuis is: %d\n", Tc);
     printf("The temp in Fernhait is: %d\n", Tf);
